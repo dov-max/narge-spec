@@ -1,6 +1,6 @@
 # Narge list — a defined, public list of hostnames
 # Spec version: 0.2
-# Build date: 2026-12-09 19:31:10 UTC
+# Build date: 2026-12-10 21:31:19 UTC
 # Feed URL: https://feeds.thecutline.org/v1/narge.txt
 # GitHub mirror: https://raw.githubusercontent.com/dov-max/narge-spec/main/dist/narge.txt
 # Spec: https://thecutline.org/spec
